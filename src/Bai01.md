@@ -1,0 +1,2 @@
+spring-boot-starter-web được gọi là "Starter" vì nó là một gói tổng hợp (dependency bundle) đã gom sẵn các thư viện cần 
+thiết để xây dựng ứng dụng web với Spring Boot. Nhờ đó không cần tự khai báo từng dependency nhỏ nữa.
